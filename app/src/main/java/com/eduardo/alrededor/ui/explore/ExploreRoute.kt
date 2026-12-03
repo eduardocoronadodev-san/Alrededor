@@ -14,7 +14,7 @@ fun ExploreRoute(
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
 
-    // Ubicación y brújula solo funcionan mientras la pantalla está visible.
+
     LifecycleStartEffect(Unit) {
         viewModel.onAction(ExploreAction.ScreenStarted)
         onStopOrDispose { viewModel.onAction(ExploreAction.ScreenStopped) }

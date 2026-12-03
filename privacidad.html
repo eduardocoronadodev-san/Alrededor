@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad · Alrededor</title>
+  <meta name="description" content="Política de privacidad de la aplicación Alrededor para Android.">
+
+  <style>
+    :root {
+      --bg: #f4f7f7;
+      --surface: #ffffff;
+      --text: #171d1d;
+      --muted: #3f4948;
+      --primary: #0b6e69;
+      --primary-soft: #bff0ea;
+      --border: #bec9c7;
+      --head-bg: #dae5e3;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e1415;
+        --surface: #161d1e;
+        --text: #dde4e3;
+        --muted: #bec9c7;
+        --primary: #63d9cf;
+        --primary-soft: #00504b;
+        --border: #3f4948;
+        --head-bg: #202a2b;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 1rem;
+    }
+
+    header {
+      background: var(--primary);
+      color: #ffffff;
+      padding: 2rem 1rem;
+    }
+    @media (prefers-color-scheme: dark) {
+      header { color: #00201e; }
+    }
+    header .inner, main, footer { max-width: 46rem; margin: 0 auto; }
+    header h1 { margin: 0 0 .25rem; font-size: 1.75rem; line-height: 1.25; }
+    header p { margin: 0; opacity: .92; }
+
+    main {
+      background: var(--surface);
+      margin-top: -1rem;
+      padding: 1.5rem 1.25rem 2rem;
+      border-radius: 1rem;
+      border: 1px solid var(--border);
+    }
+    @media (max-width: 49rem) {
+      main { margin: -1rem .75rem 0; }
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      margin: 2rem 0 .5rem;
+      color: var(--primary);
+      line-height: 1.3;
+    }
+    h3 { font-size: 1.05rem; margin: 1.25rem 0 .25rem; }
+    p, ul { margin: .5rem 0; }
+    ul { padding-left: 1.25rem; }
+    li { margin: .25rem 0; }
+    a { color: var(--primary); word-break: break-word; }
+
+    .aviso {
+      background: var(--primary-soft);
+      border-radius: .75rem;
+      padding: .9rem 1rem;
+      margin: 1rem 0;
+    }
+
+    .tabla-contenedor { overflow-x: auto; margin: .75rem 0; }
+    table { border-collapse: collapse; width: 100%; min-width: 28rem; font-size: .95rem; }
+    th, td { border: 1px solid var(--border); padding: .55rem .7rem; text-align: left; vertical-align: top; }
+    th { background: var(--head-bg); }
+
+    footer { padding: 1.5rem 1rem 2.5rem; color: var(--muted); font-size: .9rem; text-align: center; }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="inner">
+      <h1>Política de privacidad</h1>
+      <p>Alrededor · Aplicación para Android</p>
+      <p>Última actualización: 2 de diciembre de 2026</p>
+    </div>
+  </header>
+
+  <main>
+    <p>
+      Esta política explica qué datos usa la aplicación <strong>Alrededor</strong>
+      (“la app”), para qué los usa y con quién se comunica. Está escrita para que se entienda
+      sin conocimientos técnicos.
+    </p>
+
+    <div class="aviso">
+      <strong>En resumen:</strong> la app usa tu ubicación, solo mientras la tienes abierta, para
+      mostrarte lugares cercanos. No hay cuentas, no hay anuncios, no hay análisis de uso y no se
+      guarda un historial de tu ubicación.
+    </div>
+
+    <h2>1. Quién es el responsable</h2>
+    <ul>
+      <li><strong>Responsable:</strong> Eduardo Coronado</li>
+      <li><strong>Contacto para dudas sobre privacidad:</strong>
+        <a href="mailto:eduardo.coronado.dev@gmail.com">eduardo.coronado.dev@gmail.com</a></li>
+    </ul>
+
+    <h2>2. Qué hace la app</h2>
+    <p>
+      La app muestra lugares de interés que hay cerca de ti (templos, plazas, museos y otros sitios
+      con artículo en Wikipedia), indica a qué distancia y en qué dirección están, los muestra en un
+      mapa y puede leer en voz alta su descripción.
+    </p>
+
+    <h2>3. Qué datos usa la app</h2>
+
+    <h3>Tu ubicación</h3>
+    <ul>
+      <li><strong>Qué es:</strong> tu ubicación precisa o aproximada, según el permiso que concedas.</li>
+      <li><strong>Para qué se usa:</strong> buscar los lugares cercanos, calcular la distancia y la
+        dirección hacia ellos y centrar el mapa donde estás.</li>
+      <li><strong>Cómo se trata:</strong> la ubicación se usa mientras tienes la pantalla de la app
+        abierta. <strong>No se guarda un historial de tu ubicación</strong>, no se envía a ningún
+        servidor del responsable de la app y no se usa para publicidad ni para crear perfiles.</li>
+      <li><strong>Con quién se comunica:</strong> para encontrar lugares cercanos, la app envía unas
+        coordenadas a Wikipedia (ver sección 4).</li>
+      <li><strong>Tu control:</strong> solo se usa si concedes el permiso de ubicación. Puedes
+        retirarlo en cualquier momento desde los ajustes de tu teléfono; sin él, la app no puede
+        mostrar lugares cercanos.</li>
+    </ul>
+
+    <h3>Orientación del teléfono (brújula)</h3>
+    <p>
+      Se usa únicamente dentro de tu teléfono para mostrar hacia dónde queda cada lugar. No sale del
+      dispositivo.
+    </p>
+
+    <h3>Lo que se guarda en tu teléfono</h3>
+    <ul>
+      <li><strong>Lugares y resúmenes ya consultados</strong>, para que puedas verlos otra vez sin
+        conexión. Son lugares de Wikipedia que aparecieron cerca de ti; no es un registro exacto de
+        tu ubicación, pero podría indicar de forma general en qué zona estuviste.</li>
+      <li><strong>Tus ajustes:</strong> radio de búsqueda, lectura en voz alta y tema.</li>
+    </ul>
+    <p>
+      Estos datos permanecen en tu teléfono. Puedes eliminar los lugares y resúmenes guardados en
+      <strong>Ajustes → Borrar datos guardados</strong>, o desinstalando la app.
+    </p>
+
+    <h3>Lo que la app no hace</h3>
+    <ul>
+      <li>No pide que crees una cuenta.</li>
+      <li>No muestra anuncios.</li>
+      <li>No incluye herramientas de análisis ni de seguimiento de uso.</li>
+      <li>No vende tus datos ni los comparte con fines comerciales.</li>
+    </ul>
+
+    <h2>4. Servicios externos con los que se comunica la app</h2>
+    <p>
+      Para funcionar, la app se conecta a internet y solicita información a estos servicios. Como en
+      cualquier conexión a internet, cada servicio recibe también tu dirección IP y datos técnicos
+      básicos de tu dispositivo.
+    </p>
+
+    <div class="tabla-contenedor">
+      <table>
+        <thead>
+          <tr><th>Servicio</th><th>Para qué</th><th>Qué recibe</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Wikipedia (Fundación Wikimedia)</strong></td>
+            <td>Buscar lugares cercanos, obtener sus descripciones y mostrar sus fotos</td>
+            <td>Las coordenadas de la búsqueda y el nombre del artículo que consultas</td>
+          </tr>
+          <tr>
+            <td><strong>Geoapify</strong></td>
+            <td>Dibujar el mapa</td>
+            <td>Las zonas del mapa que estás viendo (peticiones de mosaicos del mapa), que indican de
+              forma general el área que consultas</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>Sus propias políticas explican cómo tratan los datos:</p>
+    <ul>
+      <li>Fundación Wikimedia:
+        <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" rel="noopener">foundation.wikimedia.org/wiki/Policy:Privacy_policy</a></li>
+      <li>Geoapify:
+        <a href="https://www.geoapify.com/privacy-policy/" rel="noopener">geoapify.com/privacy-policy</a></li>
+    </ul>
+
+    <p>
+      <strong>Otras aplicaciones.</strong> Al pulsar “Cómo llegar”, la app abre Google Maps (u otra
+      aplicación de mapas que tengas) con el destino del lugar. Se envía la ubicación del
+      <em>lugar</em>, no la tuya; después, esa aplicación se rige por su propia política. Lo mismo
+      ocurre al abrir enlaces en tu navegador.
+    </p>
+    <p>
+      <strong>Lectura en voz alta.</strong> Usa el motor de voz instalado en tu dispositivo, que se
+      rige por su propia política. La app solo le entrega el texto del lugar que quieres escuchar.
+    </p>
+    <p>
+      <strong>Google Play.</strong> Si instalaste la app desde Google Play, Google puede recopilar
+      datos técnicos (por ejemplo, fallos de la aplicación) según sus propias políticas.
+    </p>
+
+    <h2>5. Permisos que solicita la app</h2>
+    <div class="tabla-contenedor">
+      <table>
+        <thead>
+          <tr><th>Permiso</th><th>Para qué</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Ubicación precisa y aproximada</td><td>Buscar lugares cerca de ti</td></tr>
+          <tr><td>Internet</td><td>Descargar lugares, fotos y el mapa</td></tr>
+          <tr><td>Estado de la red</td><td>Saber si hay conexión para el mapa</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>6. Seguridad</h2>
+    <p>
+      Las conexiones de la app con los servicios externos usan HTTPS (cifradas). Los datos guardados
+      en tu teléfono quedan protegidos por la seguridad del propio dispositivo.
+    </p>
+
+    <h2>7. Tus derechos y opciones</h2>
+    <ul>
+      <li><strong>Retirar el permiso de ubicación</strong> en los ajustes del teléfono.</li>
+      <li><strong>Eliminar los datos guardados</strong> desde Ajustes o desinstalando la app.</li>
+      <li><strong>Consultar, corregir o eliminar tus datos personales:</strong> como la app no guarda
+        datos personales en servidores del responsable, no hay información tuya que corregir o
+        eliminar fuera de tu propio teléfono. Si tienes dudas o quieres ejercer tus derechos, escribe
+        a <a href="mailto:eduardo.coronado.dev@gmail.com">eduardo.coronado.dev@gmail.com</a>.</li>
+    </ul>
+
+    <h2>8. Menores de edad</h2>
+    <p>
+      La app no recopila de forma intencional datos personales de menores y no incluye publicidad ni
+      cuentas de usuario.
+    </p>
+
+    <h2>9. Fuentes de contenido y licencias</h2>
+    <ul>
+      <li>Los textos y fotos de los lugares provienen de <strong>Wikipedia</strong> y se usan según
+        sus licencias (Creative Commons BY-SA y las licencias de cada imagen). Cada ficha incluye un
+        enlace al artículo original.</li>
+      <li>Los datos del mapa son de <strong>OpenStreetMap</strong> (© OpenStreetMap contributors) y
+        los mosaicos del mapa los proporciona <strong>Geoapify</strong>.</li>
+    </ul>
+
+    <h2>10. Cambios en esta política</h2>
+    <p>
+      If la app cambia la forma de usar tus datos, se actualizará esta política y se modificará la
+      fecha de “Última actualización”. Te recomendamos revisarla de vez en cuando.
+    </p>
+
+    <h2>11. Contacto</h2>
+    <p>
+      Si tienes preguntas sobre esta política, escribe a
+      <a href="mailto:eduardo.coronado.dev@gmail.com"><strong>eduardo.coronado.dev@gmail.com</strong></a>.
+    </p>
+  </main>
+
+  <footer>
+    <p>Alrededor · Política de privacidad · Última actualización: 2 de diciembre de 2026</p>
+  </footer>
+</body>
+</html>

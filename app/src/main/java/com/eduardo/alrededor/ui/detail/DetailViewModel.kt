@@ -40,7 +40,6 @@ class DetailViewModel @Inject constructor(
     private val observeSettings: ObserveSettingsUseCase
 ) : ViewModel() {
 
-    /** El argumento de la ruta "detalle/{idPagina}". */
     private val placeId: Long = savedStateHandle.get<Long>("idPagina")
         ?: savedStateHandle.get<String>("idPagina")?.toLongOrNull()
         ?: checkNotNull(savedStateHandle.get<Any>("idPagina")?.toString()?.toLongOrNull())

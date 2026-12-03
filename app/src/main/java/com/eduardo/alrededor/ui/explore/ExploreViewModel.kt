@@ -39,7 +39,6 @@ class ExploreViewModel @Inject constructor(
     private val observeSettings: ObserveSettingsUseCase
 ) : ViewModel() {
 
-    /** Banderas internas; el estado que ve la pantalla se arma combinando todo. */
     private data class Core(
         val isLoading: Boolean = true,
         val isRefreshing: Boolean = false,
@@ -102,7 +101,6 @@ class ExploreViewModel @Inject constructor(
         }
     }
 
-    // ---------- Ubicación y brújula ----------
 
     /** Modo exploración apagado: una sola posición. Encendido: sigue la posición. */
     private fun startLocationUpdates() {

@@ -68,7 +68,6 @@ fun ExploreScreen(
     onSettingsClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    // La pestaña elegida es estado de la propia interfaz, no de negocio.
     var selectedTab by rememberSaveable { mutableStateOf(ExploreTab.LIST) }
 
     KeepScreenOn(enabled = state.explorationMode)
@@ -302,7 +301,6 @@ internal fun StatusBanner(@StringRes text: Int) {
     }
 }
 
-// ---------- Pantalla siempre encendida en modo exploración ----------
 
 @Composable
 private fun KeepScreenOn(enabled: Boolean) {
@@ -312,8 +310,6 @@ private fun KeepScreenOn(enabled: Boolean) {
         onDispose { view.keepScreenOn = false }
     }
 }
-
-// ---------- Vistas previas ----------
 
 private val previewPlaces = listOf(
     PlaceUi(1, "Catedral de San Buenaventura", "templo católico", null, 1840.0, 20f, RelativeDirection.FRONT),
