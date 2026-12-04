@@ -119,19 +119,19 @@
     <h3>Su ubicación</h3>
     <ul>
       <li><strong>Qué es:</strong> Su ubicación precisa o aproximada, según el permiso que haya concedido.</li>
-      <li><strong>Para qué se utiliza:</strong> Buscar lugares cercanos, calcular la distancia y la dirección hacia ellos y centrar el mapa en su posición.</li>
+      <li><strong>Para qué se utiliza:</strong> Buscar lugares cercanos, calcular la distancia y la dirección hacia ellos y centrar el mapa en su posición actual.</li>
       <li><strong>Cómo se trata:</strong> La ubicación se procesa mientras la pantalla de Alrededor permanece abierta. No se almacena un historial de su ubicación, no se transmite a ningún servidor ajeno al responsable de Alrededor y no se emplea para fines publicitarios ni para la creación de perfiles.</li>
       <li><strong>Con quién se comunica:</strong> Para localizar sitios cercanos, Alrededor transmite coordenadas geográficas a Wikipedia (consulte la sección 4).</li>
-      <li><strong>Su control:</strong> Su uso depende exclusivamente de que conceda el permiso de ubicación. Puede revocarlo en cualquier momento desde la configuración de su dispositivo.</li>
+      <li><strong>Su control:</strong> Su uso depende exclusivamente de que conceda el permiso de ubicación. Puede revocarlo en cualquier momento desde la configuración de su dispositivo; sin dicho permiso, Alrededor no podrá mostrarle lugares cercanos.</li>
     </ul>
     <h3>Orientación del dispositivo (brújula)</h3>
-    <p>Se emplea exclusivamente dentro de su dispositivo para orientar la dirección hacia la cual se encuentra el lugar seleccionado.</p>
+    <p>Se emplea exclusivamente dentro de su dispositivo para orientar la dirección hacia la cual se encuentra cada lugar. Dicha información no abandona el terminal.</p>
     <h3>Información almacenada en su dispositivo</h3>
     <ul>
-      <li><strong>Lugares y resúmenes previamente consultados</strong>, con el fin de permitir su consulta sin conexión a internet. Corresponden a fichas de Wikipedia obtenidas anteriormente.</li>
+      <li><strong>Lugares y resúmenes previamente consultados</strong>, con el fin de permitir su consulta sin conexión a internet. Corresponden a fichas de Wikipedia obtenidas en su área; no constituyen un registro exacto de su ubicación, aunque podrían reflejar de manera general la zona en la que estuvo.</li>
       <li><strong>Sus preferencias:</strong> Radio de búsqueda, lectura en voz alta y tema visual.</li>
     </ul>
-    <p>Estos datos permanecen almacenados en su dispositivo. Puede eliminar los lugares y resúmenes guardados desde <strong>Ajustes → Borrar datos guardados</strong>, o bien desinstalando Alrededor.</p>
+    <p>Estos datos permanecen almacenados en su dispositivo. Puede eliminar los lugares y resúmenes guardados accediendo a <strong>Ajustes → Borrar datos guardados</strong>, o bien desinstalando Alrededor.</p>
     <h3>Lo que Alrededor no realiza</h3>
     <ul>
       <li>No requiere el registro de cuentas de usuario.</li>
@@ -140,7 +140,7 @@
       <li>No comercializa ni comparte sus datos con fines comerciales.</li>
     </ul>
     <h2>4. Servicios externos con los que se comunica Alrededor</h2>
-    <p>Para su funcionamiento, Alrededor establece conexión con internet y solicita información a los siguientes servicios externos:</p>
+    <p>Para su funcionamiento, Alrededor establece conexión con internet y solicita información a los siguientes servicios. Como en cualquier comunicación en red, cada servicio recibe asimismo su dirección IP y datos técnicos básicos de su dispositivo.</p>
     <div class="tabla-contenedor">
       <table>
         <thead>
@@ -155,7 +155,7 @@
           <tr>
             <td><strong>Geoapify</strong></td>
             <td>Dibujar el mapa</td>
-            <td>Las zonas del mapa visualizadas (peticiones de mosaicos del mapa), que indican de forma general el área que está viendo.</td>
+            <td>Las zonas del mapa visualizadas (peticiones de mosaicos del mapa), que indican de forma general el área consultada.</td>
           </tr>
         </tbody>
       </table>
@@ -165,9 +165,9 @@
       <li>Fundación Wikimedia: <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" rel="noopener">foundation.wikimedia.org/wiki/Policy:Privacy_policy</a></li>
       <li>Geoapify: <a href="https://www.geoapify.com/privacy-policy/" rel="noopener">geoapify.com/privacy-policy</a></li>
     </ul>
-    <p><strong>Otras aplicaciones.</strong> Al pulsar «Cómo llegar», Alrededor abre Google Maps u otra aplicación de cartografía instalada en su dispositivo. Esa aplicación utilizará su ubicación para calcular la ruta hasta el lugar. Alrededor no comparte su ubicación con dicha aplicación; posteriormente, dicha aplicación se rige por su propia política de privacidad.</p>
-    <p><strong>Lectura en voz alta.</strong> Utiliza el motor de síntesis de voz instalado en su dispositivo, el cual se rige por su propia normativa de privacidad.</p>
-    <p><strong>Google Play.</strong> Si instaló Alrededor desde Google Play, Google podrá recopilar datos técnicos (tales como informes de errores y estadísticas de uso) conforme a su propia política de privacidad.</p>
+    <p><strong>Otras aplicaciones.</strong> Al pulsar «Cómo llegar», Alrededor abre Google Maps u otra aplicación de cartografía instalada en su dispositivo con el destino seleccionado. Se transmite la ubicación del lugar, no la suya; posteriormente, dicha aplicación se rige por su propia política de privacidad. El mismo criterio aplica al abrir enlaces externos en su navegador.</p>
+    <p><strong>Lectura en voz alta.</strong> Utiliza el motor de síntesis de voz instalado en su dispositivo, el cual se rige por su propia normativa. Alrededor únicamente le transfiere el texto correspondiente al lugar que desea reproducir.</p>
+    <p><strong>Google Play.</strong> Si instaló Alrededor desde Google Play, Google podrá recopilar datos técnicos (tales como informes de fallos) conforme a sus propias políticas.</p>
     <h2>5. Permisos solicitados por Alrededor</h2>
     <div class="tabla-contenedor">
       <table>
@@ -182,18 +182,18 @@
       </table>
     </div>
     <h2>6. Seguridad</h2>
-    <p>Las conexiones de Alrededor con servicios externos se realizan mediante el protocolo seguro HTTPS (cifrado) y no se envían contraseñas ni datos de cuentas, ya que Alrededor no las solicita.</p>
+    <p>Las conexiones de Alrededor con servicios externos se realizan mediante el protocolo seguro HTTPS (cifradas). Los datos almacenados en su dispositivo están protegidos por los mecanismos de seguridad propios del mismo.</p>
     <h2>7. Sus derechos y opciones</h2>
     <ul>
       <li><strong>Revocar el permiso de ubicación</strong> desde la configuración del dispositivo.</li>
       <li><strong>Eliminar los datos almacenados</strong> desde los Ajustes de Alrededor o mediante su desinstalación.</li>
-      <li><strong>Consultar, rectificar o suprimir datos personales:</strong> Dado que Alrededor no almacena datos de carácter personal en servidores del responsable, no existe información que consultar, rectificar o suprimir en ese ámbito. Para cualquier solicitud relacionada, puede escribir a eduardo.coronado.dev@gmail.com.</li>
+      <li><strong>Consultar, rectificar o suprimir datos personales:</strong> Dado que Alrededor no almacena datos de carácter personal en servidores del responsable, no existe información personal suya que deba ser rectificada o eliminada fuera de su propio dispositivo. Si tiene alguna consulta o desea ejercer sus derechos, puede escribir a <a href="mailto:eduardo.coronado.dev@gmail.com">eduardo.coronado.dev@gmail.com</a>.</li>
     </ul>
     <h2>8. Menores de edad</h2>
-    <p>Alrededor no recopila de forma intencionada datos personales de menores de edad y carece de espacios de registro o de comunicación entre usuarios.</p>
+    <p>Alrededor no recopila de forma intencionada datos personales de menores de edad y carece de espacios publicitarios o sistemas de registro de usuarios.</p>
     <h2>9. Fuentes de contenido y licencias</h2>
     <ul>
-      <li>Los textos y fotografías de los lugares proceden de <strong>Wikipedia</strong> y se utilizan bajo los términos de sus licencias (Creative Commons BY-SA y las correspondientes a cada fotografía).</li>
+      <li>Los textos y fotografías de los lugares proceden de <strong>Wikipedia</strong> y se utilizan bajo los términos de sus licencias (Creative Commons BY-SA y las correspondientes a cada imagen). Cada ficha incluye un enlace al artículo original.</li>
       <li>Los datos cartográficos pertenecen a <strong>OpenStreetMap</strong> (© OpenStreetMap contributors) y los mosaicos del mapa son proporcionados por <strong>Geoapify</strong>.</li>
     </ul>
     <h2>10. Modificaciones a esta política</h2>
